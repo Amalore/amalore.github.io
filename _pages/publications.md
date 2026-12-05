@@ -39,6 +39,9 @@ permalink: /publications/
 2. **Marie Amalore Nambi**,  Francesco Navarra, Ayesha Asloob Qureshi, and Dharm Veer, “Squarefree powers of simplicial forests.”  
    [arXiv](https://arxiv.org/abs/2611.27531){: .btn .btn--primary .btn--small }
 
+3. **Marie Amalore Nambi** and S Selvaraja, “Symbolic powers of binomial edge ideals via *d*-sequences.”  
+   [arXiv](https://arxiv.org/abs/2612.04627){: .btn .btn--primary .btn--small }
+
 
 {: .publication-list}
 
